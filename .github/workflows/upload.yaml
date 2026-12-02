@@ -34,7 +34,7 @@ jobs:
     - uses: calcit-lang/setup-calcit@v1.5.1
       with:
         tools: calcit,caps
-        caps-version: "0.1.1"
+        caps-version: "0.1.2"
         deps-file: deps.cirru
 
     - name: Resolve and verify toolchain
